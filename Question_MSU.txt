@@ -1,0 +1,4 @@
+- I used AI for asking how can I download from scipy.spatial.distance import cdist
+for this library
+- I used AI for asking how to A slice with: every XX row up to row x, every XX column up to column y
+- I used AI for asking how to calculate ndarray dist, matrix of distances between each two points in A create ndarray nearest, determining which points are closest to each other
